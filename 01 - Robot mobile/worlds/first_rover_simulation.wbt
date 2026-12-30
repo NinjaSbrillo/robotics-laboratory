@@ -1,0 +1,41 @@
+#VRML_SIM R2027a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/objects/factory/containers/protos/WoodenBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2027a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation -0.21250131648644044 0.3724196529221632 0.9034084306717892 1.126681694589353
+  position -0.8690128877704241 -1.528305254769333 0.8654782461123811
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+}
+WoodenBox {
+  translation -0.134022 0.196936 0.05
+  rotation 0 0 1 -0.523595307179586
+  size 0.1 0.1 0.1
+}
+WoodenBox {
+  translation 0.181551 -0.17588 0.05
+  rotation 0 0 1 -0.785395307179586
+  name "wooden box(1)"
+  size 0.1 0.1 0.1
+}
+E-puck {
+  rotation 0 0 1 -0.523595307179586
+  controller "epuck_go_forward"
+}
+WoodenBox {
+  translation 0.424772 0.401285 0.05
+  name "wooden box(2)"
+  size 0.1 0.1 0.1
+}
